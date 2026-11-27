@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Golden Jubilee logo placeholder">
+  <circle cx="60" cy="60" r="56" fill="#fff" stroke="#B8893A" stroke-width="4"/>
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#B8893A" stroke-width="1.5"/>
+  <text x="60" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="700" fill="#B8893A">50</text>
+  <text x="60" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#0F4A3F">1976 – 2026</text>
+  <text x="60" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="2" fill="#0F4A3F">JUBILEE</text>
+</svg>

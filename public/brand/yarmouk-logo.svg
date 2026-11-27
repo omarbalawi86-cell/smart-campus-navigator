@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Yarmouk University logo placeholder">
+  <circle cx="60" cy="60" r="56" fill="#0F4A3F"/>
+  <circle cx="60" cy="60" r="48" fill="none" stroke="#DCEFE8" stroke-width="2"/>
+  <path d="M32 74V50l28-18 28 18v24" fill="none" stroke="#DCEFE8" stroke-width="3"/>
+  <path d="M46 74V60h28v14" fill="none" stroke="#DCEFE8" stroke-width="3"/>
+  <text x="60" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#9FF3D4">YU</text>
+</svg>
